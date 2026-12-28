@@ -1,0 +1,6 @@
+{
+  "name": "ReserveBridge",
+  "description": "ACID-compliant restaurant reservation booking platform with MERN stack architecture, concurrency control, idempotency, transactional outbox, and real-time floor operations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
