@@ -101,26 +101,6 @@
 
 ---
 
-## 📸 Application Screenshots
-
-### 📅 Booking Management
-
-![Booking Management](screenshots/bookings.png)
-
-### 🪑 Table Management
-
-![Table Management](screenshots/tables.png)
-
-### 🍔 POS & Billing
-
-![POS and Billing](screenshots/pos.png)
-
-### 📲 QR Booking
-
-![QR Booking](screenshots/qr-booking.png)
-
----
-
 ## 🏗️ System Architecture
 
 ```text
